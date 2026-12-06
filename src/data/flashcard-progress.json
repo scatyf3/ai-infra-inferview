@@ -12,16 +12,16 @@
     "last_review": "2026-10-25T15:00:48.658Z"
   },
   "bagu-benchmark-design": {
-    "stability": 1.1604102,
-    "difficulty": 7.01519095,
-    "elapsed_days": 0,
-    "scheduled_days": 1,
-    "reps": 4,
+    "stability": 12.99179574,
+    "difficulty": 7.00340413,
+    "elapsed_days": 42,
+    "scheduled_days": 13,
+    "reps": 5,
     "lapses": 1,
     "learning_steps": 0,
     "state": 2,
-    "due": "2026-10-26T15:08:12.771Z",
-    "last_review": "2026-10-25T15:08:12.771Z"
+    "due": "2026-12-19T13:42:14.829Z",
+    "last_review": "2026-12-06T13:42:14.829Z"
   },
   "bagu-bf16-fp16": {
     "stability": 2.3065,
