@@ -816,16 +816,16 @@
     "last_review": "2026-10-25T14:53:04.498Z"
   },
   "torch-broadcast-rule": {
-    "stability": 9.72996048,
-    "difficulty": 9.48008616,
-    "elapsed_days": 9,
-    "scheduled_days": 10,
-    "reps": 8,
-    "lapses": 0,
+    "stability": 1.62223702,
+    "difficulty": 9.81433622,
+    "elapsed_days": 42,
+    "scheduled_days": 0,
+    "reps": 9,
+    "lapses": 1,
     "learning_steps": 0,
-    "state": 2,
-    "due": "2026-11-04T14:39:50.374Z",
-    "last_review": "2026-10-25T14:39:50.374Z"
+    "state": 3,
+    "due": "2026-12-06T14:15:05.223Z",
+    "last_review": "2026-12-06T14:05:05.223Z"
   },
   "torch-broadcast-trap": {
     "stability": 34.79933684,
