@@ -1356,16 +1356,16 @@
     "last_review": "2026-10-25T13:57:28.123Z"
   },
   "torch-write-expand": {
-    "stability": 3.22157666,
-    "difficulty": 7.65389226,
-    "elapsed_days": 0,
-    "scheduled_days": 3,
-    "reps": 6,
-    "lapses": 1,
+    "stability": 1.04280424,
+    "difficulty": 9.21407871,
+    "elapsed_days": 42,
+    "scheduled_days": 0,
+    "reps": 7,
+    "lapses": 2,
     "learning_steps": 0,
-    "state": 2,
-    "due": "2026-10-28T19:53:01.304Z",
-    "last_review": "2026-10-25T19:53:01.304Z"
+    "state": 3,
+    "due": "2026-12-06T13:53:46.383Z",
+    "last_review": "2026-12-06T13:43:46.383Z"
   },
   "torch-write-masked-fill": {
     "stability": 0.212,
