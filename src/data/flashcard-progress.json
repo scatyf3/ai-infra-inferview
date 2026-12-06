@@ -948,16 +948,16 @@
     "last_review": "2026-10-25T13:49:47.322Z"
   },
   "torch-masked-fill": {
-    "stability": 9.68876448,
-    "difficulty": 7.00340413,
-    "elapsed_days": 9,
-    "scheduled_days": 10,
-    "reps": 4,
+    "stability": 43.62015255,
+    "difficulty": 6.9916291,
+    "elapsed_days": 42,
+    "scheduled_days": 44,
+    "reps": 5,
     "lapses": 1,
     "learning_steps": 0,
     "state": 2,
-    "due": "2026-11-04T13:51:33.277Z",
-    "last_review": "2026-10-25T13:51:33.277Z"
+    "due": "2027-01-19T14:04:45.146Z",
+    "last_review": "2026-12-06T14:04:45.146Z"
   },
   "torch-matmul-batch": {
     "stability": 79.80449519,
